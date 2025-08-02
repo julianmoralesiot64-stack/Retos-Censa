@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innovaciones Tecnológicas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Innovaciones Tecnológicas</h1>
+  </header>  <div class="layout">
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="#">Proyecto Solar</a></li>
+          <li><a href="#">Hidrógeno Verde</a></li>
+          <li><a href="#">Parque Eólico</a></li>
+          <li><a href="#">Transformación Productiva</a></li>
+          <li><a href="#">Paneles Urbanos</a></li>
+        </ul>
+      </nav>
+    </aside><main class="contenido">
+  <section class="bloque-grande-superior">
+    <h2>Proyecto Solar</h2>
+    <p>Descripción de un proyecto de energía solar...</p>
+  </section>
+
+  <section class="bloques-medios">
+    <div class="bloque-pequeno">Hidrógeno Verde</div>
+    <div class="bloque-pequeno">Parque Eólico</div>
+    <div class="bloque-pequeno">Transformación</div>
+  </section>
+
+  <section class="bloque-grande-inferior">
+    <h2>Paneles Urbanos</h2>
+    <p>Paneles solares en zonas urbanas...</p>
+  </section>
+</main>
+
+  </div>  <footer class="footer">
+    <p>&copy; 2025 Innovaciones Energéticas</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,222 @@
+:root {
+  --bg: #f5f7fa;
+  --text-col: #333;
+  --blue: #0077cc;
+  --blue-li: #005fa3;
+  --white: #ffffff;
+  --gray: #e0e0e0;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-col);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: var(--blue);
+  color: var(--white);
+  padding: 1rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.sidebar {
+  background-color: var(--white);
+  padding: 1rem;
+  width: 220px;
+  position: fixed;
+  top: 70px;
+  left: 0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-height: fit-content;
+  overflow-y: auto;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 1rem;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: var(--blue);
+  font-weight: bold;
+}
+
+.sidebar ul li a:hover {
+  color: var(--blue-li);
+}
+
+main {
+  margin-left: 240px;
+  padding: 2rem;
+  flex: 1;
+}
+
+.item1, .item2, .item3, .item4, .item5 {
+  background: var(--white);
+  padding: 1rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 2rem;
+}
+
+.contenedor-centro {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.item2, .item3, .item4 {
+  flex: 1 1 250px;
+}
+
+/* Carrusel */
+.carrusel {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  aspect-ratio: 16 / 9;
+  margin: 2rem auto;
+  overflow: hidden;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  background-color: var(--gray);
+}
+
+.carrusel-imagenes {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  flex: 0 0 100%;
+  height: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Botones carrusel */
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: var(--white);
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: var(--gray);
+  color: var(--text-col);
+  margin-top: auto;
+}
+
+/* 🔥 LISTAS CON DISEÑO MEJORADO */
+main ul {
+  padding-left: 0;
+  margin-top: 1rem;
+  list-style: none;
+}
+
+main ul li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 1rem;
+  background-color: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0.75rem 1rem 0.75rem 2.5rem;
+  color: var(--text-col);
+  transition: background-color 0.3s ease;
+}
+
+main ul li::before {
+  content: '✔';
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--blue);
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+main ul li:hover {
+  background-color: #f0f8ff;
+}
+
+/* ✅ IMÁGENES EN LA SECCIÓN DE TIPOS */
+.grid-tipos img {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: block;
+  margin: 1rem auto 0 auto;
+}
+
+/* ✅ BORDE AZUL A TODAS LAS IMÁGENES QUE NO ESTÉN EN EL CARRUSEL */
+img:not(.slide img) {
+  border-left: 4px solid var(--blue);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    position: static;
+    width: 100%;
+  }
+
+  main {
+    margin-left: 0;
+  }
+
+  .contenedor-centro {
+    flex-direction: column;
+  }
+
+  .carrusel-btn {
+    font-size: 20px;
+    padding: 8px;
+  }
+}

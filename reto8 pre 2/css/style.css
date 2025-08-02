@@ -1,0 +1,27 @@
+:root {
+    --bg: #fff;
+    --text-col: #333;
+    --blue: #1a73e8;
+    --blue-li: #00c3ff;
+    --white: #f5f9fc;
+    --gray: #acacac;
+    --radius: 8px;
+    --shadow: 0 4px 8px rgba(0, 0, 0, 0.1)
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: var(--white);
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    margin: 20px;
+    margin: 20px auto;
+}
+
+#outputBox {
+     padding: 20px;
+     font-weight: bolder;
+}

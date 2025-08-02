@@ -1,0 +1,99 @@
+body { 
+font-family: Verdana, sans-serif;
+background-color: #e6f9f5;
+color: #333;
+margin: 0;
+padding: 20px;
+}
+    h1{
+        font-size: 40px;
+        text-align: center;
+        color: #00897b;
+    }
+    h2, h3 { 
+        font-size: 26px;
+        margin-top: 30px;
+        color: #00695c;
+        text-align: center;
+    }
+    p { 
+        line-height: 1.6;
+        font-size: 18px;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 18px;
+    }
+    .center { 
+        text-align: center;
+    }
+    .layout-grid{
+        display: grid;
+        grid-template-columns: 1fr 2fr 2fr;
+        grid-template-rows: auto 1fr 1fr auto;
+        gap: 20px;
+        padding: 20px;
+        grid-template-areas: 
+            "header header header"
+            "sidebar contenido-1 contenido-2"
+            "sidebar contenido-3 contenido-3"
+            "footer footer footer";
+    }
+    .header {
+        grid-area: header;
+    }
+    .sidebar {
+        grid-area: sidebar;
+        background-color: #e6f9f5;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+    }
+    .sidebar ul {
+        list-style-type: none;
+        padding-left: 0;
+    }
+    .sidebar ul li {
+        margin-bottom: 10px;
+    }
+    .sidebar ul li a{
+        text-decoration: none;
+        color: #333;
+        transition:  0.4s;
+    }
+    .sidebar ul li a:hover {
+        color: #fff;
+    }
+    .contenido-1, .contenido-2, .contenido-3 {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .contenido-1 {
+        grid-area: contenido-
+    }
+    .contenido-2 {
+        grid-area: contenido-2;
+    }
+    .contenido-3 {
+        grid-area: contenido-3;
+    }
+    footer { 
+        grid-area: footer;
+        background-color: #004d40;
+        color: white;
+        text-align: center;
+        padding: 15px 10px;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+    footer a { 
+        color: #a5d6d7;
+        text-decoration: none;
+    }
+    footer a:hover { 
+        text-decoration: underline;
+    }
+    ul {
+        list-style-type: disc;
+    }
